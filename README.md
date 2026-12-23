@@ -1,11 +1,11 @@
 <a href="https://x6x3.github.io/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 850px)" srcset="./art/hero-phone-still.webp">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./art/hero-still.webp">
-    <source media="(max-width: 850px)" type="image/avif" srcset="./art/hero-phone.avif">
-    <source media="(max-width: 850px)" srcset="./art/hero-phone-still.webp">
-    <source type="image/avif" srcset="./art/hero.avif">
-    <img src="./art/hero-still.webp" width="100%" alt="A glass figure, a zero for a head and an x for a body, in front of a wall of bytes. It melts, gathers itself, stands and waves. A drop of the same glass runs along the wall, and the bytes it passes read: I patch for fun.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 850px)" srcset="./art/patch-phone-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./art/patch-still.webp">
+    <source media="(max-width: 850px)" type="image/avif" srcset="./art/patch-phone.avif">
+    <source media="(max-width: 850px)" srcset="./art/patch-phone-still.webp">
+    <source type="image/avif" srcset="./art/patch.avif">
+    <img src="./art/patch-still.webp" width="100%" alt="A glass figure, a zero for a head and an x for a body, in front of a wall of bytes. It melts, gathers itself, stands and waves. A drop of the same glass runs along the wall, and the bytes it passes read: I patch for fun.">
   </picture>
 </a>
 
