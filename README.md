@@ -1,7 +1,11 @@
 <a href="https://x6x3.github.io/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./figure-dark.svg">
-    <img src="./figure-light.svg" width="100%" height="304" alt="A waving figure, a zero for a head and an x for a body, in front of a wall of bytes. Where it stands and where it has been, the bytes read as words: I build tools for the things I want to understand.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 850px)" srcset="./art/hero-phone-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./art/hero-still.webp">
+    <source media="(max-width: 850px)" type="image/avif" srcset="./art/hero-phone.avif">
+    <source media="(max-width: 850px)" srcset="./art/hero-phone-still.webp">
+    <source type="image/avif" srcset="./art/hero.avif">
+    <img src="./art/hero-still.webp" width="100%" alt="A glass figure, a zero for a head and an x for a body, in front of a wall of bytes. It melts, gathers itself, stands and waves. A drop of the same glass runs along the wall, and the bytes it passes read: I build tools for the things I want to understand.">
   </picture>
 </a>
 
@@ -9,11 +13,26 @@
 
 Independent developer working on iOS and reverse engineering. Mostly C++, Swift, Objective-C and C.
 
-**[More of this at x6x3.github.io](https://x6x3.github.io/)**
+**Visit [x6x3.github.io](https://x6x3.github.io/) to know me better.**
 
-<table>
-  <tr>
-    <td width="84"><a href="https://x6x3.github.io/Wipey/"><img src="./wipey.svg" width="56" height="56" alt="Wipey"></a></td>
-    <td><strong><a href="https://x6x3.github.io/Wipey/">Wipey</a></strong><br>Find the files taking up space on your Mac. Built in Swift and Rust. <a href="https://github.com/x6x3/Wipey">Source</a></td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 850px)" srcset="./art/bytes-phone-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./art/bytes-still.webp">
+  <source media="(max-width: 850px)" type="image/avif" srcset="./art/bytes-phone.avif">
+  <source media="(max-width: 850px)" srcset="./art/bytes-phone-still.webp">
+  <source type="image/avif" srcset="./art/bytes.avif">
+  <img src="./art/bytes-still.webp" width="100%" alt="A small function changes from C++ to Swift, Objective-C and C. The twelve bytes under it stay the same: 1f 8c 01 71 e0 17 9f 1a c0 03 5f d6.">
+</picture>
+
+One function, written four ways. Compiled for iPhone, all four become the same twelve bytes.
+
+<a href="https://x6x3.github.io/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 850px)" srcset="./art/visit-phone-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./art/visit-still.webp">
+    <source media="(max-width: 850px)" type="image/avif" srcset="./art/visit-phone.avif">
+    <source media="(max-width: 850px)" srcset="./art/visit-phone-still.webp">
+    <source type="image/avif" srcset="./art/visit.avif">
+    <img src="./art/visit-still.webp" width="100%" alt="x6x3.github.io, read through a glass button. The figure sits on its edge and waves.">
+  </picture>
+</a>
