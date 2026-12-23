@@ -15,6 +15,7 @@ Independent developer working on iOS and reverse engineering. Mostly C++, Swift,
 
 **Visit [x6x3.github.io](https://x6x3.github.io/) to know me better.**
 
+<p>
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 850px)" srcset="./art/bytes-phone-still.webp">
   <source media="(prefers-reduced-motion: reduce)" srcset="./art/bytes-still.webp">
@@ -23,6 +24,7 @@ Independent developer working on iOS and reverse engineering. Mostly C++, Swift,
   <source type="image/avif" srcset="./art/bytes.avif">
   <img src="./art/bytes-still.webp" width="100%" alt="A small function changes from C++ to Swift, Objective-C and C. The twelve bytes under it stay the same: 1f 8c 01 71 e0 17 9f 1a c0 03 5f d6.">
 </picture>
+</p>
 
 One function, written four ways. Compiled for iPhone, all four become the same twelve bytes.
 
