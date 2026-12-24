@@ -2,6 +2,4 @@
 
 # Ali Al-Sharif
 
-Independent developer working on iOS and reverse engineering. Mostly C++, Swift, Objective-C and C, for iOS, iPadOS, macOS and Linux.
-
 **Visit [x6x3.github.io](https://x6x3.github.io/) to know me better.**
